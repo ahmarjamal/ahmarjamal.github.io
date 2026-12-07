@@ -144,3 +144,11 @@ main .content-section>.section-heading{margin-bottom:17px}
   .bio .position{font-size:15px}
   .section-heading{align-items:baseline}
 }
+
+/* Technical toolkit: concise, distinct tags in a dedicated section. */
+.toolkit-group+.toolkit-group{margin-top:16px}
+.toolkit-group h3{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:8px;letter-spacing:0}
+.tool-tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.tool-tags li{display:inline-flex;align-items:center;min-height:32px;padding:5px 11px;border:1px solid #cddfe2;border-radius:6px;background:#edf5f5;color:#245968;font-size:14px;font-weight:650;line-height:1.35}
+:root[data-theme="dark"] .tool-tags li{border-color:#38545e;background:#1c303b;color:#a9dfd8}
+@media(max-width:760px){.toolkit-group+.toolkit-group{margin-top:14px}.tool-tags{gap:7px}.tool-tags li{font-size:14px;padding:5px 10px;min-height:31px}}

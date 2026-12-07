@@ -1,984 +1,117 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-
-    <!-- SEO Meta Tags -->
-    <meta name="description"
-        content="Hi! I am Muhammad Ahmar Jamal, an international undergraduate EEE Student at Bilkent University. Looking for freelance opportunities in Full-Stack, Android or Software development.">
-    <meta name="author" content="Muhammad Ahmar Jamal - Bilkent University (Ankara)">
-
-    <!-- OG Meta Tags to improve the way the post looks when you share the page on LinkedIn, Facebook, Google+ -->
-    <meta property="og:site_name" content="Muhammad Ahmar Jamal" /> <!-- website name -->
-    <meta property="og:site" content="index.html" /> <!-- website link -->
-    <meta property="og:title" content="Muhammad Ahmar Jamal's Personal Website" />
-    <!-- title shown in the actual shared post -->
-    <meta property="og:description"
-        content="Hi! I am Muhammad Ahmar Jamal, an international undergraduate EEE Student at Bilkent University. Looking for freelance opportunities in Full-Stack, Android or Software development." />
-    <!-- description shown in the actual shared post -->
-    <meta property="og:image" content="images/logo.jpg" /> <!-- image link, make sure it's jpg -->
-    <meta property="og:url" content="index.html" /> <!-- where do you want your post to link to -->
-    <meta property="og:type" content="Personal Website" />
-
-    <!-- Website Title -->
-    <title>Muhammad Ahmar Jamal || EEE Student at Bilkent || PCB Designer, Electrical and Electronics Engineer</title>
-
-    <!-- Styles -->
-    <link href="https://fonts.googleapis.com/css?family=Montserrat:500,700&amp;display=swap&amp;subset=latin-ext"
-        rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,600&amp;display=swap&amp;subset=latin-ext"
-        rel="stylesheet">
-    <link href="css/bootstrap.css" rel="stylesheet">
-    <link href="css/fontawesome-all.css" rel="stylesheet">
-    <link href="css/swiper.css" rel="stylesheet">
-    <link href="css/magnific-popup.css" rel="stylesheet">
-    <link href="css/styles.css" rel="stylesheet">
-
-    <!-- Favicon  -->
-    <link rel="icon" href="images/logo.svg">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muhammad Ahmar Jamal</title>
+<meta name="description" content="Muhammad Ahmar Jamal — Joint PhD student at NTU and KTH. Trustworthy AI, LLM agents, inference-time verification, and efficient ML systems.">
+<meta property="og:title" content="Muhammad Ahmar Jamal">
+<meta property="og:description" content="Joint PhD student at NTU and KTH. Research in trustworthy language models, agents and ML systems.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#111a24">
+<script>try{const t=localStorage.getItem("ahmar-site-theme");document.documentElement.dataset.theme=t==="light"?"light":"dark"}catch{document.documentElement.dataset.theme="dark"}</script>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
-
-<body data-spy="scroll" data-target=".fixed-top">
-
-    <!-- Preloader -->
-    <div class="spinner-wrapper">
-        <div class="spinner">
-            <div class="bounce1"></div>
-            <div class="bounce2"></div>
-            <div class="bounce3"></div>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="shell nav-wrap">
+    <a class="site-name" href="#about"><span class="wordmark" aria-hidden="true"><img src="mark.svg" width="36" height="36" alt=""></span><span>Ahmar Jamal</span></a>
+    <nav aria-label="Page navigation"><a href="#research">Research</a><a href="#work">Experience</a><a href="#papers">Papers</a><a href="#teaching">Teaching</a><a class="nav-cv" href="Muhammad_Ahmar_Jamal_CV.pdf" target="_blank" rel="noopener">CV <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m-4-4 4 4 4-4M4 14v3h12v-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="true" hidden><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13.4A9.5 9.5 0 0 1 10.6 3.1 9.5 9.5 0 1 0 20.9 13.4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M4.9 4.9 7 7m10 10 2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></button></nav>
+  </div>
+</header>
+<main id="main" class="shell">
+  <section class="intro" id="about" aria-labelledby="name">
+    <div class="portrait-area">
+      <figure class="portrait"><img src="profile.webp" width="1254" height="1254" alt="Portrait of Muhammad Ahmar Jamal"></figure>
+      <div class="portrait-caption"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 18s6-6 6-10a6 6 0 0 0-12 0c0 4 6 10 6 10Z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="8" r="2" fill="currentColor"/></svg> Based in Singapore</div>
+    </div>
+    <div class="bio">
+      <div class="bio-heading"><div class="hello">Hello! I'm Ahmar.</div>
+      <h1 id="name">Muhammad Ahmar Jamal</h1>
+      <p class="position">Joint PhD student at <span>NTU</span> &amp; <span>KTH</span></p></div>
+      <p class="bio-copy">I work on <strong>trustworthy AI and language model systems</strong>, especially how to make LLMs and agents safer, more reliable, and more efficient in real-world settings.</p>
+      <p class="bio-copy">I'm pursuing a joint PhD at Nanyang Technological University and KTH Royal Institute of Technology, through NTU's Interdisciplinary Graduate Programme. I am supervised by <a href="https://wptay.github.io/members.html" target="_blank" rel="noopener noreferrer">Prof. Wee Peng Tay</a> and co-supervised by <a href="https://www.kth.se/profile/janssonm" target="_blank" rel="noopener noreferrer">Prof. Magnus Jansson</a>.</p>
+      <div class="contact-row">
+        <a class="cv-button" href="Muhammad_Ahmar_Jamal_CV.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8ZM14 2v6h6M8 13h8m-8 4h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>View CV</a>
+        <a class="contact-link" href="mailto:ahmarjamal30@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Email</a>
+        <a class="contact-link" href="https://www.linkedin.com/in/muhammad-ahmar-jamal/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 10v7m0-10v.1M12 17v-7m0 3a3 3 0 0 1 6 0v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>LinkedIn</a>
+        <a class="contact-link" href="https://github.com/ahmarjamal" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5v-3c-2.7.6-3.3-1.2-3.3-1.2-.4-1.1-1-1.4-1-1.4-.9-.6.1-.6.1-.6 1 .1 1.6 1 1.6 1 .9 1.6 2.3 1.1 2.8.8.1-.6.4-1.1.7-1.3-2.2-.2-4.5-1.1-4.5-4.9a3.8 3.8 0 0 1 1-2.8c-.1-.3-.5-1.3.1-2.7 0 0 .8-.3 2.8 1a9.8 9.8 0 0 1 5 0c2-1.3 2.8-1 2.8-1 .6 1.4.2 2.4.1 2.7a3.8 3.8 0 0 1 1 2.8c0 3.8-2.3 4.7-4.5 4.9.4.3.8.9.8 1.9v3.8A10 10 0 0 0 12 2Z" fill="currentColor"/></svg>GitHub</a>
+      </div>
+    </div>
+  </section>
+  <section class="affiliation-line" aria-label="Academic affiliations">
+    <div><span class="affiliation-mark ntu">NTU</span><span><strong>Nanyang Technological University</strong><small>Singapore · PhD, Interdisciplinary Graduate Programme</small></span></div>
+    <div><span class="affiliation-mark kth">KTH</span><span><strong>KTH Royal Institute of Technology</strong><small>Sweden · Joint doctoral degree</small></span></div>
+  </section>
+  <div class="page-grid">
+    <div class="main-column">
+      <section class="content-section" id="research">
+        <header class="section-heading"><h2>Research interests</h2><span>What I'm working on</span></header>
+        <p>My research centres on making AI systems dependable beyond controlled benchmarks. I'm particularly interested in catching and correcting model failures without sacrificing utility or performance.</p>
+        <div class="research-topics">
+          <article><h3>LLM agents &amp; alignment</h3><p>Safer agent harnesses and reinforcement learning under biased preference feedback.</p></article>
+          <article><h3>Inference-time verification</h3><p>Verifiers and streaming guardrails for reliable generated text and structured outputs.</p></article>
+          <article><h3>Statistical reliability</h3><p>Conformal prediction, efficient uncertainty quantification and model unlearning.</p></article>
         </div>
-    </div>
-    <!-- end of preloader -->
-
-
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-md navbar-dark navbar-custom fixed-top">
-        <!-- Text Logo - Use this if you don't have a graphic logo -->
-        <!-- <a class="navbar-brand logo-text page-scroll" href="index.html">Muhammad Ahmar Jamal</a> -->
-
-        <!-- Image Logo -->
-        <!-- <a class="navbar-brand logo-image" href="index.html"><img src="images/logo.svg" alt="Brand/Perosonal Logo"></a> -->
-        <a class="navbar-brand logo-text page-scroll" href="index-2.html">Muhammad Ahmar Jamal</a>
-
-        <!-- Mobile Menu Toggle Button -->
-        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExampleDefault"
-            Muhammad Ahmar Jamal-controls="navbarsExampleDefault" Muhammad Ahmar Jamal-expanded="false" Muhammad Ahmar
-            Jamal-label="Toggle navigation">
-            <span class="navbar-toggler-awesome fas fa-bars"></span>
-            <span class="navbar-toggler-awesome fas fa-times"></span>
-        </button>
-        <!-- end of mobile menu toggle button -->
-
-        <div class="collapse navbar-collapse" id="navbarsExampleDefault">
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item">
-                    <a class="nav-link page-scroll" href="#header">HOME <span class="sr-only">(current)</span></a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link page-scroll" href="#intro">INTRO</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link page-scroll" href="#skills">SKILLS</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link page-scroll" href="#projects">PROJECTS<a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link page-scroll" href="#experience">EXPERIENCE</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link page-scroll" href="#honors">HONORS</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link page-scroll" href="#contact">GET IN TOUCH</a>
-                </li>
-            </ul>
+      </section>
+      <section class="content-section" id="work">
+        <header class="section-heading"><h2>Experience</h2><span>Selected work</span></header>
+        <p>Before my PhD, I worked across machine learning research and engineering, with an emphasis on inference efficiency, computer vision and resource-constrained deployment.</p>
+        <div class="work-list">
+          <article><div class="work-top"><h3>NICEST Lab · University of Illinois Chicago</h3><span>2025</span></div><p class="work-role">Research Assistant</p><p>Worked on distributed Mixture-of-Experts LLM inference across edge devices. Achieved a <strong>2.5× inference speedup in simulation</strong> and reduced tail latency by <strong>44%</strong> through token scheduling.</p></article>
+          <article><div class="work-top"><h3>Karel Electronics · Ankara</h3><span>2024–25</span></div><p class="work-role">Systems Engineering Lead · Final-year project</p><p>Led a team of five building an edge video analytics system, deploying five vision models on NVIDIA Jetson Nano at <strong>30 FPS</strong> and reducing end-to-end latency by <strong>30%</strong> with a 5G gateway.</p></article>
+          <article><div class="work-top"><h3>Arıkan Lab · Bilkent University</h3><span>2024–25</span></div><p class="work-role">Undergraduate Researcher</p><p>Built diffusion models from scratch and used them as priors for blind image denoising. Reproduced the Restormer denoising model, <strong>matching its published results</strong>.</p></article>
+          <article><div class="work-top"><h3>CTAR Lab · Bilkent University</h3><span>2024</span></div><p class="work-role">Undergraduate Researcher</p><p>Implemented and compared analog and digital over-the-air federated learning, studying how device updates can be aggregated directly over a wireless channel.</p></article>
         </div>
-    </nav> <!-- end of navbar -->
-    <!-- end of navbar -->
-
-
-    <!-- Header -->
-    <header id="header" class="header">
-        <div class="header-content">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-12">
-                        <div class="text-container">
-                            <img class="cover-image" src="images/Muhammad Ahmar Jamal.jpg" alt="DP">
-                            <h1> <span id="js-rotating">PCB Designer, Electrical Engineer, Electronics Engineer, Python
-                                    Programmar</h1>
-                            <p class="p-heading p-large">Hi! I am Muhammad Ahmar Jamal</p>
-                            <a target="_blank" class="btn-solid-lg page-scroll" href="Muhammad Ahmar Jamal-CV.pdf">View
-                                Resume</a>
-                        </div>
-                    </div> <!-- end of col -->
-                </div> <!-- end of row -->
-            </div> <!-- end of container -->
-        </div> <!-- end of header-content -->
-    </header> <!-- end of header -->
-    <!-- end of header -->
-
-
-    <!-- Intro -->
-    <div id="intro" class="basic-1">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-5">
-                    <div class="text-container">
-                        <div class="section-title">INTRO</div>
-                        <h2>Highly ambitious and motivated EEE student</h2>
-                        <p>Hello!</p>
-                        <p>I am Ahmar, an international <b> sophomore </b> majoring in <b>Electrical and Electronics
-                                Engineering</b> from <b>Bilkent University (Turkey)</b>. I have an entrepreneurial and
-                            solution-oriented mindset. I have rich experience in <b>PCB Design, Python programming,
-                                Osciloscope, MATLAB, LTSpice, and VHDL</b>, along with a passion for complex and
-                            intriguing engineering problems.</p>
-                    </div> <!-- end of text-container -->
-                </div> <!-- end of col -->
-                <div class="col-lg-7">
-                    <div class="image-container">
-                        <a target="_blank" href="https://w3.bilkent.edu.tr/bilkent/">
-                            <img class="img-fluid" src="images/bilkent_uni.jpg" alt="Bilkent University">
-                        </a>
-                    </div> <!-- end of image-container -->
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-        </div> <!-- end of container -->
-    </div> <!-- end of basic-1 -->
-    <!-- end of intro -->
-
-    <!-- Skills  -->
-
-    <!-- end of intro -->
-
-
-    <!-- Skills -->
-    <div id="skills" class="cards-1">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="text-container">
-                        <div class="section-title">SKILLS</div>
-                        <h2>Here is a comprehensive list of my skills</h2>
-                        <br>
-                    </div> <!-- end of text-container -->
-
-                    <!-- Card -->
-                    <div class="card">
-                        <span class="fa-stack">
-                            <span class="hexagon"></span>
-                            <i class="full-stack"></i>
-                        </span>
-                        <div class="card-body">
-                            <h4 class="card-title">Engineering Skills</h4>
-
-                            <ul>
-                                <li>
-                                    <p>PCB Design </p>
-                                </li>
-                                <li>
-                                    <p>Osciloscope </p>
-                                </li>
-                                <li>
-                                    <p>MATLAB </p>
-                                </li>
-                                <li>
-                                    <p>LTSpice </p>
-                                </li>
-                                <li>
-                                    <p>VHDL </p>
-                                </li>
-                            </ul>
-
-                        </div>
-                    </div>
-                    <!-- end of card -->
-
-                    <!-- Card -->
-                    <div class="card">
-                        <span class="fa-stack">
-                            <span class="hexagon"></span>
-                            <i class="android"></i>
-                        </span>
-                        <div class="card-body">
-                            <h4 class="card-title">Programming Skills</h4>
-                            <ul>
-                                <li>
-                                    <p>Python</p>
-                                </li>
-                                <li>
-                                    <p>C++</p>
-                                </li>
-                                <li>
-                                    <p>C (Programming Language)</p>
-                                </li>
-                                <li>
-                                    <p>8051 Assembly</p>
-                                </li>
-                                <li>
-                                    <p>CorelDraw</p>
-                                </li>
-                                <li>
-                                    <p>Microsoft office</p>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <!-- end of card -->
-
-                    <!-- Card -->
-                    <div class="card">
-                        <span class="fa-stack">
-                            <span class="hexagon"></span>
-                            <i class="graphic"></i>
-                        </span>
-                        <div class="card-body">
-                            <h4 class="card-title">Soft Skills</h4>
-                            <ul>
-                                <li>
-                                    <p>Communication Skills</p>
-                                </li>
-                                <li>
-                                    <p>Negotiation Skills</p>
-                                </li>
-                                <li>
-                                    <p>Research</p>
-                                </li>
-                                <li>
-                                    <p>Team Leadership</p>
-                                </li>
-                                <li>
-                                    <p>Project Planning</p>
-                                </li>
-                                <li>
-                                    <p>Business Development Planning</p>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <!-- end of card -->
-
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-        </div> <!-- end of container -->
-    </div> <!-- end of cards-1 -->
-    <!-- end of description -->
-
-
-    <!-- Projects -->
-    <div id="projects" class="filter">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="section-title">PROJECTS</div>
-                    <h2>Projects That I Am Proud Of</h2>
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-            <div class="row">
-                <div class="col-lg-12">
-                    <!-- Filter -->
-                    <div class="button-group filters-button-group">
-                        <a class="button is-checked" data-filter="*"><span>SHOW ALL</span></a>
-                        <a class="button" data-filter=".Electronics"><span>Electronics</span></a>
-                        <a class="button" data-filter=".android-app"><span>Signals</span></a>
-                        <a class="button" data-filter=".web"><span>PCB Design</span></a>
-                        <a class="button" data-filter=".misc"><span>MISCELLANEOUS</span></a>
-                    </div> 
-                    <!-- end of button group -->
-                    <div class="grid">
-                        <div class="element-item misc">
-                            <!-- <a class="popup-with-move-anim" href="#project-1"><div class="element-item-overlay"><span>Cryptocurrency Trading Bot</span></div><img src="images/Crypto-Binance.jpg" alt="Crypto Trading Bot Based on Binance API"></a> -->
-                        </div>
-                        <div class="element-item Electronics">
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/IEgpuexGVbk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                            <h3>Automated Boom Barrier </h3>
-                            <p>The Basys3 board, Arduino Mega 2560, Ultrasonic sensor HC-SR04, and RC servo motor SG90,
-                                RFID reader RDM6300 and 125 kHz cards were used to make a real-world automated gated
-                                barrier that permits only authorized people to pass. VHDL was used as the major
-                                programming language, and C++ (Arduino) was used for the operation of RFID scanner. It
-                                was completed as a course project for Introduction to Digital Design.</p>
-                        </div>
-                        <div class="element-item web">
-                            <!-- <a class="popup-with-move-anim" ><div class="element-item-overlay"><span>PCB Design 1</span></div><img src="images/PCB design 1.jpg" alt="PCB Design 1"></a>
-                                 <a class="popup-with-move-anim" "><div class="element-item-overlay"><span>PCB Design 2</span></div><img src="images/PCB design 2.jpg" alt="PCB Design 2"></a> -->
-                            <img src="images/PCB design 1.jpg" alt="PCB Design 1">
-                            <img src="images/PCB design 2.jpg" alt="PCB Design 2">
-                            <h3>PCB Design</h3>
-                            <p>Successfully designed PCB using KiCad</p>
-                        </div>
-                        <div class="element-item android-app">
-                            <img src="images/TRC-11.jpg" alt="TRC-11">
-                            <h3>TRC-11 (Transmitter-Receiver)</h3>
-                            <p>Built a radio with High-Frequency transmitter-receiver operating in the 11-meter amateur
-                                band at 27Mhz. Discrete passive components and active integrated circuits were used to
-                                implement the analog signal processing required in the transceiver. </p>
-                            <!-- <a class="popup-with-move-anim" href="#project-5"><div class="element-item-overlay"><span>Smart-Music Player App</span></div><img src="images/project-4.jpg" alt="Project-4 Image"></a> -->
-                        </div>
-                        <!-- <div class="element-item misc">
-                            <a class="popup-with-move-anim" href="#project-6"><div class="element-item-overlay"><span>Programmable Processor</span></div><img src="images/project-5.jpg" alt="Project-3 Image"></a>
-                        </div>  -->
-                    </div> 
-                    <!-- end of grid -->
-                    <!-- end of filter -->
-
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-        </div> <!-- end of container -->
-    </div> <!-- end of filter -->
-    <!-- end of projects -->
-
-    <!-- Biance Lightboxe -->
-    <!-- Lightbox -->
-    <div id="project-1" class="lightbox-basic zoom-anim-dialog mfp-hide">
-        <div class="row">
-            <button title="Close (Esc)" type="button" class="mfp-close x-button">×</button>
-            <div class="col-lg-8">
-                <img class="img-fluid" src="images/Crypto-Binance.jpg" alt="Crypto Trading Bot Based on Binance API">
-            </div> <!-- end of col -->
-            <div class="col-lg-4">
-                <h3>Cryptocurrency Trading Bot for Binance & Kucoin</h3>
-                <hr class="line-heading">
-
-                <p>Python bot with <b>integrated APIs</b> of Binance, Kucoin, and Telegram that requests <b>live crypto
-                        price data</b> from exchanges, executes a variety of <b>trade orders</b> (Market/Limit/ OCO),
-                    and sends <b>notifications on user's Telegram account</b> after preliminary calculations of multiple
-                    TA-indicators and candle patterns.</p>
-                <p> The project is currently in <b>Backtesting Phase</b>, whereby different combinations of strategies
-                    are being tested against the PNL of HODLing.
-                </p>
-                <h6> ~ Python, API Integration, JSON, websockets, requests, TA-Indicators and candle patterns</h6>
-                <a class="mfp-close as-button btn-solid-reg " href="#contact" style="color: white;">Contact Me</a>
-                <a class="btn-outline-reg mfp-close as-button" href="#projects">BACK</a>
-            </div> <!-- end of col -->
-        </div> <!-- end of row -->
-    </div>
-    <!-- end of lightbox-basic -->
-    <!-- end of lightbox -->
-
-    <!-- Habinet Lightbox -->
-    <div id="project-2" class="lightbox-basic zoom-anim-dialog mfp-hide">
-        <div class="row">
-            <button title="Close (Esc)" type="button" class="mfp-close x-button">×</button>
-            <div class="col-lg-8">
-                <img class="img-fluid" src="images/Habinet.jpg" alt="Habinet - Social Media of Productivity">
-            </div> <!-- end of col -->
-            <div class="col-lg-4">
-                <h3>Habinet: The Social Media Of Productivity</h3>
-                <hr class="line-heading">
-                <p>A <b>gamified</b> habit tracking desktop application with integrated social media features such as
-                    <b>groups, group chat, leaderboards, past trends/habits visualizing graphs and to-do list</b>.The
-                    application uses a relational <b>database</b> hosted on a web server to store user data.
-                <p>This project was created as a semester-long project for the <b>CS-102 course</b>. The project was
-                    done by a team of four members, including myself. </p>
-                <h6>~ Java, JDBC, MySQL, Swing and Database Management</h6>
-                <a class="btn-solid-reg" href="#github-link">DETAILS</a> <a class="btn-outline-reg mfp-close as-button"
-                    href="#projects">BACK</a>
-            </div> <!-- end of col -->
-        </div> <!-- end of row -->
-    </div>
-    <!-- end of lightbox-basic -->
-    <!-- end of lightbox -->
-
-    <!-- Resume Lightbox -->
-    <div id="project-3" class="lightbox-basic zoom-anim-dialog mfp-hide">
-        <div class="row">
-            <button title="Close (Esc)" type="button" class="mfp-close x-button">×</button>
-            <div class="col-lg-8">
-                <img class="img-fluid" src="images/project-3.jpg" alt="Personal Website">
-            </div> <!-- end of col -->
-            <div class="col-lg-4">
-                <h3>Personal Website</h3>
-                <hr class="line-heading">
-                <p>An online <b>mobile-friendly</b> and responsive resume website, that lists my work experience,
-                    projects and awards in an interactive way. The website is styled and animated using <b>CSS,
-                        Bootstrap and Javascript</b> with a contact me form implemented using PHP. The website is hosted
-                    on <b>Github Pages</b> and updated using <b>Git</b>.) </p>
-                <p>This website was created as personal project to practice full-stack technologies and tools.</p>
-                <h6>~ HTML, CSS, Bootstrap, JavaScript, PHP, Git and Github Pages</h6>
-                <a class="btn-solid-reg mfp-close as-button" href="#header" style="color: white;">DETAILS</a> <a
-                    class="btn-outline-reg mfp-close as-button" href="#projects">BACK</a>
-            </div> <!-- end of col -->
-        </div> <!-- end of row -->
-    </div>
-    <!-- end of lightbox-basic -->
-    <!-- end of lightbox -->
-
-    <!-- Lightbox -->
-    <div id="project-4" class="lightbox-basic zoom-anim-dialog mfp-hide">
-        <div class="row">
-            <button title="Close (Esc)" type="button" class="mfp-close x-button">x</button>
-            <div class="col-lg-8">
-                <img class="img-fluid" src="images/project-4.jpg" alt="Project-4 Image">
-            </div> <!-- end of col -->
-            <div class="col-lg-4">
-                <h3>Mood-based Music Player</h3>
-                <hr class="line-heading">
-                <p>An android application with an <b>animated UI design</b> using XML and Java that plays .mp3 music
-                    files and groups music files using the <b>user's past preferences</b> to play later using the
-                    <b>user's current mood selections</b>.</p>
-                <p>This is another personal project started to practice the features of Android Studio and to explore
-                    the practical uses of Java.</p>
-                <h6>~ Java, XML, Android Studio</h6>
-                <a class="btn-solid-reg mfp-close as-button" href="#header" style="color: white;">DETAILS</a> <a
-                    class="btn-outline-reg mfp-close as-button" href="#projects">BACK</a>
-            </div> <!-- end of col -->
-        </div> <!-- end of row -->
-    </div>
-    <!-- end of lightbox-basic -->
-    <!-- end of lightbox -->
-
-    <!-- Lightbox -->
-    <div id="project-5" class="lightbox-basic zoom-anim-dialog mfp-hide">
-        <div class="row">
-            <button title="Close (Esc)" type="button" class="mfp-close x-button">×</button>
-            <div class="col-lg-8">
-                <img class="img-fluid" src="images/project-5.jpg" alt="Java Project">
-            </div> <!-- end of col -->
-            <div class="col-lg-4">
-                <h3>Simplified 32-bit Programmable Processor </h3>
-                <hr class="line-heading">
-                <p>A five instruction <b>(Load, Store, Jump, Add, Subtract)</b> processor implemented for <b>Basys-3
-                        FPGA board</b> using simplified datapath and controller. The processor had <b>predefined
-                        intruction set in ROM</b> and could also input and <b>run external instructions<b> on runtime.
-                </p>
-                <p>This project was created as a final project for the <b>CS-223 course</b>. The project was an
-                    <b>individual</b> project completed in four weeks. </p>
-                <h6>~ SystemVerilog, Vivado and Assembly</h6>
-                <a class="btn-solid-reg mfp-close as-button" href="#header" style="color: white;">DETAILS</a> <a
-                    class="btn-outline-reg mfp-close as-button" href="#projects">BACK</a>
-            </div> <!-- end of col -->
-        </div> <!-- end of row -->
-    </div>
-    <!-- end of lightbox-basic -->
-    <!-- end of lightbox -->
-
-
-    <!-- Experience -->
-    <div id="experience" class="cards-2">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="section-title">EXPERIENCE</div>
-                    <h2>Professional Job / Internship Roles</h2>
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-
-            <div class="row">
-                <div class="col-lg-12">
-
-                    <!-- Card -->
-                    <div class="card">
-                        <div class="card-image">
-                            <img class="img-fluid" src="images/Pakistan Railways.png" alt="Pakistan Railways">
-                        </div>
-                        <div class="card-body">
-                            <h3 class="card-title">Trainee Electrical Engineer</h3>
-                            <br>
-                            <ul class="list-unstyled li-space-lg">
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body">3 Months Training as Intern in <strong>the largest
-                                            transportation network</strong> of Pakistan. </div>
-                                </li>
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body">Worked in Electrical and Mechanical Workshop of Pakistan
-                                        Railways.</div>
-                                </li>
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body"><strong>Detection of Problems in electrical
-                                            circuits</strong> of locomotives made in USA and China.</div>
-                                </li>
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body"><strong>Maintenance of electrical circuits</strong> in
-                                        Locomotives made in China and USA.</div>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="button-container">
-                            <a target="_blank" class="btn-solid-reg page-scroll"
-                                href="https://www.pakrail.gov.pk/">DETAILS</a>
-                        </div> <!-- end of button-container -->
-                    </div>
-                    <!-- end of card -->
-
-
-                    <!-- Card -->
-                    <div class="card">
-                        <div class="card-image">
-                            <img class="img-fluid" src="images/RCDP.png" alt="RCDP">
-                        </div>
-                        <div class="card-body">
-                            <h3 class="card-title">Member Technical Team at RCDP</h3>
-                            <br>
-                            <ul class="list-unstyled li-space-lg">
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body">Worked as member of Technical Team at Rural Community
-                                        Development Program (RCDP) during summer breaks for two years.</div>
-                                </li>
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body">Attended weekly group meetings and developed presentations
-                                        for it.</div>
-                                </li>
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body">Conducted different surveys and recorded the results.</div>
-                                </li>
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body">Created and maintained a list of farmers in district
-                                        Sheikhupura.</div>
-                                </li>
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body">Visited Futtowala, Mehta Suja, Chak 44 and other villages
-                                        with a team.</div>
-                                </li>
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body">Persuaded 100+ farmers to use solar energy to power their
-                                        tube wells.</div>
-                                </li>
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body">Successfully Converted 100+ diesel powered tube wells to
-                                        Solar Energy.</div>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="button-container">
-                            <a target="_blank" class="btn-solid-reg page-scroll"
-                                href="https://www.facebook.com/RCDP.PAK/">DETAILS</a>
-                        </div> <!-- end of button-container -->
-                    </div>
-                    <!-- end of card -->
-
-                    <!-- Card -->
-                    <div class="card">
-                        <div class="card-image">
-                            <img class="img-fluid" src="images/pcb design.png" alt="PCB Design">
-                        </div>
-                        <div class="card-body">
-                            <h3 class="card-title">PCB Designer</h3>
-                            <br>
-                            <ul class="list-unstyled li-space-lg">
-                                <li class="media">
-                                    <i class="fas fa-square"></i>
-                                    <div class="media-body">Working as PCB Designer (Layout Engineer) as a freelancer
-                                        with multiple companies.</div>
-                                </li>
-                            </ul>
-                        </div>
-                        <div class="button-container">
-                            <a target="_blank" class="btn-solid-reg page-scroll"
-                                href="https://www.fiverr.com/">DETAILS</a>
-                        </div> <!-- end of button-container -->
-                    </div>
-                    <!-- end of card -->
-
-
-                </div> <!-- end of col -->
-            </div> <!-- end of row -->
-        </div> <!-- end of container -->
-    </div> <!-- end of cards-2 -->
-    <!-- end of services -->
-
-
-    <div class="headings-container" id="education">
-        <h3 class="counter"></h3>
-        <h1 class="section-heading text-center">
-            My Educational Background<br>
-        </h1>
-        <!-- <span class="section-sub-heading">my educational background</span> -->
-    </div>
-
-    <div class="row flex-md-wrap mb-5 mt-5" id="education-bsc">
-        <div class="col-12 col-md-5 mx-auto mb-5">
-            <!-- First card goes here -->
-            <!--Not a bootstrap card implementation-->
-            <div class="card">
-                <img class="education-logo" src="images/bilkent-logo.png" width="125px" height="125px">
-                <div class="card-body education-card">
-                    <h5 class="card-header">Bachelors in Electrical amd Electronics Engineering</h5>
-                    <p class="card-text">
-                        <strong class="font-content-theme">From:</strong>
-                    <div class="education-detail font-content-theme">
-                        Bilkent University,<br>Ankara, Turkey.
-                    </div>
-                    <strong class="font-content-theme">Highlights:</strong>
-                    <div class="education-detail font-content-theme">
-                        Recipient of 100% scholarship for the duration of the University, <br> Honor and High Honor Student.
-                    </div>
-                    <strong class="font-content-theme">Relevant Courses:</strong>
-                    <div class="education-detail font-content-theme">
-                        Analog Electronics, Introduction to Digital Circuit Design, Introduction to Programming in
-                        Python, Microprocessors, PHYS 101, Calculus 1 and 2, Circuit Theory, Engineering Mathematics I
-                        and II,
-                    </div>
-                    <br>
-                    </p>
-                </div>
-            </div>
+        <p class="tools"><strong>Tools I work with:</strong> Python, PyTorch, Hugging Face, OpenCV, TensorRT, Docker, Git and Linux.</p>
+      </section>
+      <section class="content-section" id="papers">
+        <header class="section-heading"><h2>Selected manuscripts</h2><span>2026</span></header>
+        <div class="paper-list">
+          <article class="paper"><span class="paper-state preparation">In preparation</span><h3>GraphCheck: Whole-Graph Verification and Repair of LLM-Extracted Knowledge Graphs</h3><p class="authors"><strong>M. A. Jamal</strong>, M. Jansson, W. P. Tay</p><p>Training an LLM verifier to repair knowledge graphs as a whole in a single pass.</p></article>
+          <article class="paper"><span class="paper-state review">Under review</span><h3>Watch and Correct: Efficient Streaming Intervention for LLM Alignment with Distribution-Free Guarantees</h3><p class="authors">Y. Alkhatib*, S. A. Syed Hesham*, <strong>M. A. Jamal*</strong>, X. Geng, M. Jansson, Y. Liu, X. Jiang, W. P. Tay</p><p>Correcting unsafe LLM outputs as they are generated, with a distribution-free bound on harm and lower latency.</p></article>
+          <article class="paper"><span class="paper-state review">Under review</span><h3>Conformal Budget Training: Failure-Aware Probability Allocation for Efficient Prediction Sets</h3><p class="authors"><strong>M. A. Jamal</strong>, M. Jansson, W. P. Tay</p><p>Learning to allocate probability so conformal prediction sets remain compact without sacrificing accuracy.</p></article>
+          <article class="paper"><span class="paper-state review">Under review</span><h3>Conformal Unlearning: A New Paradigm for Output Control Under Conformal Prediction</h3><p class="authors">Y. Alkhatib, <strong>M. A. Jamal</strong>, W. P. Tay</p><p>Rethinking model unlearning in terms of controlling outputs rather than reproducing a retrained model.</p></article>
         </div>
-        <div class="col-12 col-md-5 mx-auto mb-5">
-            <!-- First card goes here -->
-            <!--Not a bootstrap card implementation-->
-            <div class="card">
-                <img class="education-logo" src="images/lgs-logo.png" width="125px" height="125px">
-                <div class="card-body education-card">
-                    <h5 class="card-header">Advanced Level</h5>
-                    <p class="card-text">
-                        <strong class="font-content-theme">From:</strong>
-                    <div class="education-detail font-content-theme">
-                        Lahore Grammar School for Boys (LGS),<br>Lahore, Pakistan.
-                    </div>
-                    <strong class="font-content-theme">Highlights:</strong>
-                    <div class="education-detail font-content-theme">
-                        Recipient of 100% scholarship for the duration of the high school, <br> 3 A*s, Prefect(monitor).
-                    </div>
-                    <strong class="font-content-theme">Courses:</strong>
-                    <div class="education-detail font-content-theme">
-                        Physics, Chemistry, Mathematics.
-                    </div>
-                    <br>
-                    </p>
-                </div>
-            </div>
+        <p class="footnote">* Equal contribution.</p>
+      </section>
+    </div>
+    <aside class="support-column">
+      <section id="news" class="side-section">
+        <header class="side-heading"><h2>News</h2></header>
+        <div class="news-list">
+          <article><time datetime="2025-08">Aug 2025</time><p>Started my PhD at NTU in Singapore.</p></article>
+          <article><time datetime="2025-06">Jun 2025</time><p>Graduated from Bilkent University with High Honors.</p></article>
+          <article><time datetime="2025-01">Jan 2025</time><p>Joined the NICEST Lab as a research assistant.</p></article>
         </div>
-        <div class="col-12 col-md-5 mx-auto mb-5">
-            <!-- First card goes here -->
-            <!--Not a bootstrap card implementation-->
-            <div class="card">
-                <img class="education-logo" src="images/beaconhouse-logo.png" width="125px" height="125px">
-                <div class="card-body education-card">
-                    <h5 class="card-header">Ordinary Level</h5>
-                    <p class="card-text">
-                        <strong class="font-content-theme">From:</strong>
-                    <div class="education-detail font-content-theme">
-                        Beaconhouse School System (BSS)<br>Lahore, Pakistan.
-                    </div>
-                    <strong class="font-content-theme">Highlights:</strong>
-                    <div class="education-detail font-content-theme">
-                        Recipient of 100% scholarship for the duration of the high school, <br> O-level Program's Salutorian, Grades: 9 A*s, 1 A, Prefect(monitor)
-                    </div>
-                    <strong class="font-content-theme">Relevant Courses:</strong>
-                    <div class="education-detail font-content-theme">
-                        Physics, Chemistry, Mathematics, Biology,
-                        Global Perspectives, Environmental Management.
-                    </div>
-                    <br>
-                    </p>
-                </div>
-            </div>
+      </section>
+      <section id="teaching" class="side-section">
+        <header class="side-heading"><h2>Teaching</h2></header>
+        <p class="side-description">Teaching Assistant · NTU</p>
+        <div class="courses">
+          <article><span>EE6406</span><strong>Analytic &amp; Ensemble Machine Learning</strong></article>
+          <article><span>DIP</span><strong>Design &amp; Innovation Project</strong></article>
         </div>
-
-
-
-
-
-        <!-- Honors -->
-        <div id="honors" class="slider">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-12">
-                        <div class="section-title" style="text-align: center;">HONORS</div>
-                        <br>
-                        <h2>List of Academic and Extra-Curricular Honors/ Awards</h2>
-                        <br>
-                    </div> <!-- end of col -->
-                </div> <!-- end of row -->
-                <div class="row">
-                    <div class="col-lg-12">
-
-                        <!-- Card Slider -->
-                        <div class="slider-container">
-                            <div class="swiper-container card-slider">
-                                <div class="swiper-wrapper">
-
-                                    <!-- Slide -->
-                                    <div class="swiper-slide">
-                                        <div class="card">
-                                            <img class="card-image" src="images/Bilkent.jpg"
-                                                alt="High Honor Student Certificate">
-                                            <div class="card-body">
-                                                <div class="testimonial-author">High Honor Roll</div>
-                                                <br>
-                                                <div class="testimonial-text">Obtained High Honor certificate upon
-                                                    securing <b>3.79 CGPA</b> as a Sophomore.</div>
-                                                <br>
-                                                <div class="testimonial-author"> - Bilkent University</div>
-                                            </div>
-                                        </div>
-                                    </div> <!-- end of swiper-slide -->
-                                    <!-- end of slide -->
-
-                                    <!-- Slide -->
-                                    <div class="swiper-slide">
-                                        <div class="card">
-                                            <img class="card-image" src="images/beaconhouse-logo.png"
-                                                alt="BSS">
-                                            <div class="card-body">
-                                                <div class="testimonial-author">Captain of Science and Maths Teams at School
-                                                </div>
-                                                <br>
-                                                <div class="testimonial-text">1st in Pak and 5th in the world in World Education Games; <br> 
-                                                    24th in Pak in IKSC 2018; <br> 
-                                                    Runners up in NSTC-STEM 2017; <br> 
-                                                    participated in BISC Bangkok.
-                                                    </div>
-                                                <br>
-                                                <div class="testimonial-author"> - Beaconhouse School System</div>
-                                            </div>
-                                        </div>
-                                    </div> <!-- end of swiper-slide -->
-                                    <!-- end of slide -->
-
-                                    <!-- Slide -->
-                                    <div class="swiper-slide">
-                                        <div class="card">
-                                            <img class="card-image" src="images/lgs-logo.png" alt="LGS">
-                                            <div class="card-body">
-                                                <div class="testimonial-author">President Debates Society</div>
-                                                <br>
-                                                <div class="testimonial-text">I led my team to victory at interschool events: <br>
-                                                    LUMS Urdu IV,<br> 
-                                                    SUPARCO 2017,<br> 
-                                                    Faiz International Festival 2017 and 2018.
-                                                    </div>
-                                                <br>
-                                                <div class="testimonial-author">- Lahore Grammar School</div>
-                                            </div>
-                                        </div>
-                                    </div> <!-- end of swiper-slide -->
-                                    <!-- end of slide -->
-
-                                    <!-- Slide -->
-                                    <div class="swiper-slide">
-                                        <div class="card">
-                                            <img class="card-image" src="images/Beaconhouse.jpg"
-                                                alt="Beaconhouse School System BSCS">
-                                            <div class="card-body">
-                                                <div class="testimonial-author">Salutorian Award</div>
-                                                <br>
-                                                <div class="testimonial-text">Received Salutorian Award for securing second position and perfect
-                                                    grades <b>(9A* and 1A)</b> in O-Levels</div>
-                                                <br>
-                                                <div class="testimonial-author"> - Beaconhouse School System</div>
-                                            </div>
-                                        </div>
-                                    </div> <!-- end of swiper-slide -->
-                                    <!-- end of slide -->
-
-
-                                    <!-- Slide -->
-                                    <div class="swiper-slide">
-                                        <div class="card">
-                                            <img class="card-image" src="images/tbt.jpg" alt="Table Tennis">
-                                            <div class="card-body">
-                                                <div class="testimonial-author">Regional Table Tennis Champion 2018
-                                                </div>
-                                                <br>
-                                                <div class="testimonial-text">Won <b>Gold Medal</b> at Inter-Regional
-                                                    Table Tennis Championship 2018. <br>
-                                                    Nationals nominee. <br> 
-                                                    Won <b>Gold Medal</b> at JT Fest 2017,<br> 
-                                                    Won <b>Gold Medal</b> at Sports Enthusia 2018 and many more
-                                                </div>
-                                                <br>
-                                                <div class="testimonial-author">- BSS Central Region and Lahore Grammar School LGS-JT</div>
-                                            </div>
-                                        </div>
-                                    </div> <!-- end of swiper-slide -->
-                                    <!-- end of slide -->
-
-                                    <!-- Slide -->
-                                    <div class="swiper-slide">
-                                        <div class="card">
-                                            <img class="card-image" src="images/MUN.png" alt="MUN">
-                                            <div class="card-body">
-                                                <div class="testimonial-author">Head of Publications at Model United Nations</div>
-                                                <br>
-                                                <div class="testimonial-text">Headed management meetings,<br> 
-                                                    Collected information by sitting in committee sessions,<br> 
-                                                    Wrote newsletters and <br> 
-                                                    Managed social media campaign.
-                                                    </div>
-                                                <br>
-                                                <div class="testimonial-author">- Beaconhouse School System BSCS</div>
-                                            </div>
-                                        </div>
-                                    </div> <!-- end of swiper-slide -->
-                                    <!-- end of slide -->
-
-                                </div> <!-- end of swiper-wrapper -->
-
-                                <!-- Add Arrows -->
-                                <div class="swiper-button-next"></div>
-                                <div class="swiper-button-prev"></div>
-                                <!-- end of add arrows -->
-
-                            </div> <!-- end of swiper-container -->
-                        </div> <!-- end of sliedr-container -->
-                        <!-- end of card slider -->
-
-                    </div> <!-- end of col -->
-                </div> <!-- end of row -->
-            </div> <!-- end of container -->
-        </div> <!-- end of slider -->
-        <!-- end of Honors -->
-
-
-        <!-- Contact -->
-        <div id="contact" class="form-2">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-6">
-                        <div class="text-container">
-                            <div class="section-title">Get In Touch</div>
-                            <h2>Contact Me Using This Form</h2>
-                            <p class="">I am looking forward to availing all types of new learning opportunities and
-                                connecting with new like-minded people.</p>
-                            <p class="">Use my social media handles or this form to contact me regarding <strong>Job or
-                                    Freelance opportunities</strong>.</p>
-                            <ul class=" list-unstyled li-space-lg">
-                                <li class="address"><i class=" white fas fa-map-marker-alt"></i> Bilkent University -
-                                    Main Campus, Ankara, Turkey.</li>
-                                <li><i class="fas fa-phone"></i><a href="tel:00923074601558">+90 (552) 733 46 97</a>
-                                </li>
-                                <li><i class="fas fa-envelope"></i><a
-                                        href="mailto:ahmarjamal30@gmail.com">ahmarjamal30@gmail.com</a></li>
-                            </ul>
-                            <h3>Follow Me On Social Media</h3>
-
-                            <span class="fa-stack">
-                                <a target="_blank" href="https://www.facebook.com/ahmar.jamal.549">
-                                    <span class="hexagon"></span>
-                                    <i class="fab fa-facebook-f fa-stack-1x"></i>
-                                </a>
-                            </span>
-                            <!-- <span class="fa-stack">
-                                <a target="_blank" href="https://twitter.com/_atherrrrr">
-                                    <span class="hexagon"></span>
-                                    <i class="fab fa-twitter fa-stack-1x"></i>
-                                </a>
-                            </span> -->
-                            <span class="fa-stack">
-                                <a target="_blank" href="https://www.instagram.com/ahmar.jamal.37/">
-                                    <span class="hexagon"></span>
-                                    <i class="fab fa-instagram fa-stack-1x"></i>
-                                </a>
-                            </span>
-                            <span class="fa-stack">
-                                <a target="_blank" href="https://github.com/ahmarjamal">
-                                    <span class="hexagon"></span>
-                                    <i class="fab fab fa-github fa-stack-1x"></i>
-                                </a>
-                            </span>
-                            <span class="fa-stack">
-                                <a target="_blank" href="https://www.linkedin.com/in/muhammad-ahmar-jamal/">
-                                    <span class="hexagon"></span>
-                                    <i class="fab fa-linkedin-in fa-stack-1x"></i>
-                                </a>
-                            </span>
-
-                        </div> <!-- end of text-container -->
-                    </div> <!-- end of col -->
-                    <div class="col-lg-6">
-
-                        <!-- Contact Form -->
-                        <form id="my-form" data-toggle="validator" data-focus="false"
-                            action="https://formspree.io/f/moqylezn" method="POST">
-                            <br>
-                            <div class="form-group">
-                                <input type="text" class="form-control-input" name="name" required>
-                                <label class="label-control" for="cname">Name</label>
-                                <div class="help-block with-errors"></div>
-                            </div>
-                            <div class="form-group">
-                                <input type="email" class="form-control-input" name="_replyto" required>
-                                <label class="label-control" for="cemail">Email</label>
-                                <div class="help-block with-errors"></div>
-                            </div>
-                            <div class="form-group">
-                                <textarea class="form-control-textarea" name="message" required></textarea>
-                                <label class="label-control" for="cmessage">Your message</label>
-                                <div class="help-block with-errors"></div>
-                            </div>
-                            <div class="form-group">
-                                <button id="my-form-button" type="submit" class="form-control-submit-button">SUBMIT
-                                    MESSAGE</button>
-                            </div>
-                            <div class="form-message">
-                                <div id="my-form-status" class="h3 text-center hidden"></div>
-                            </div>
-                        </form>
-                        <!-- end of contact form -->
-
-                    </div> <!-- end of col -->
-                </div> <!-- end of row -->
-            </div> <!-- end of container -->
-        </div> <!-- end of form-2 -->
-        <!-- end of contact -->
-
-
-        <!-- Copyright -->
-        <div class="copyright">
-            <div class="container">
-                <div class="row">
-                    <div class="col-lg-12">
-                        <p class="p-small">Copyright © 2023 <a href="#header">Muhammad Ahmar Jamal</a></p>
-                    </div> <!-- end of col -->
-                </div> <!-- enf of row -->
-            </div> <!-- end of container -->
-        </div> <!-- end of copyright -->
-        <!-- end of copyright -->
-
-
-        <!-- Scripts -->
-        <script src="js/jquery.min.js"></script> <!-- jQuery for Bootstrap's JavaScript plugins -->
-        <script src="js/popper.min.js"></script> <!-- Popper tooltip library for Bootstrap -->
-        <script src="js/bootstrap.min.js"></script> <!-- Bootstrap framework -->
-        <script src="js/jquery.easing.min.js"></script> <!-- jQuery Easing for smooth scrolling between anchors -->
-        <script src="js/swiper.min.js"></script> <!-- Swiper for image and text sliders -->
-        <script src="js/jquery.magnific-popup.js"></script> <!-- Magnific Popup for lightboxes -->
-        <script src="js/morphext.min.js"></script> <!-- Morphtext rotating text in the header -->
-        <script src="js/isotope.pkgd.min.js"></script> <!-- Isotope for filter -->
-        <script src="js/validator.min.js"></script> <!-- Validator.js - Bootstrap plugin that validates forms -->
-        <script src="js/scripts.js"></script> <!-- Custom scripts -->
-
-        <!-- Script from Fromspree since PHP doesnt work on GitHub Pages -->
-        <script>
-            var form = document.getElementById("my-form");
-
-            async function handleSubmit(event) {
-                event.preventDefault();
-                var status = document.getElementById("my-form-status");
-                var data = new FormData(event.target);
-                fetch(event.target.action, {
-                    method: form.method,
-                    body: data,
-                    headers: {
-                        'Accept': 'application/json'
-                    }
-                }).then(response => {
-                    status.innerHTML = "Thanks for your submission!";
-                    form.reset()
-                }).catch(error => {
-                    status.innerHTML = "Oops! There was a problem submitting your form"
-                });
-            }
-            form.addEventListener("submit", handleSubmit)
-        </script>
-
-
+      </section>
+      <section class="side-section" id="education">
+        <header class="side-heading"><h2>Education</h2></header>
+        <p class="education-school">NTU &amp; KTH</p><p class="side-description">Joint PhD · 2025–present</p>
+        <p class="education-school second">Bilkent University</p><p class="side-description">BSc, Electrical &amp; Electronics Engineering · 2025</p><p class="side-description merit">Full merit scholarship; High Honors</p>
+      </section>
+      <section class="side-section" id="more">
+        <header class="side-heading"><h2>Outside research</h2></header>
+        <p>I play table tennis and previously captained Bilkent University's team. I also competed at the national level for Lahore.</p>
+      </section>
+    </aside>
+  </div>
+  <section class="contact-footer" id="contact">
+    <div><h2>Let's connect.</h2><p>I'm interested in research and industry opportunities in applied AI, LLM systems, and machine learning engineering.</p></div>
+    <div class="contact-actions"><a class="contact-cta" href="mailto:ahmarjamal30@gmail.com">Get in touch</a><a class="contact-address" href="mailto:ahmarjamal30@gmail.com">ahmarjamal30@gmail.com</a></div>
+  </section>
+</main>
+<footer class="shell footer"><span>© 2026 Muhammad Ahmar Jamal</span><a href="#about">Back to top</a></footer>
+<script src="theme.js" defer></script>
 </body>
-
-
 </html>
